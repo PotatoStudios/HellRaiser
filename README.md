@@ -7,6 +7,10 @@
 
 **An independent virtual tube synthesizer for the M-VAVE FM-1.**
 
+<p align="center">
+  <img src="HL_poster_mini_H.jpeg" width="100%" alt="PEELER HELLRAISER">
+</p>
+
 `B00010` · `v1.0.4` · `BETA`
 
 ---
@@ -36,6 +40,14 @@ Different tubes respond differently to musical signals, operating conditions and
 The result can range from subtle harmonic enrichment and warm, expressive analogue-inspired sounds to aggressive saturation, unstable textures, strange modulation and beautifully destructive sonic chaos.
 
 And, because eleven historically inspired virtual tubes apparently weren't enough trouble, HELLRAISER also introduces the **A12S** — Potato Studios' own original virtual tube, designed specifically for musical experimentation.
+
+<p align="center">
+  <img src="HL_A12S_V2.png" width="100%" alt="A12S Virtual Tube Concept">
+</p>
+
+<p align="center">
+  <em>A12S — Potato Studios' original virtual vacuum tube. Concept artwork illustrating its imagined physical appearance.</em>
+</p>
 
 ---
 
@@ -164,7 +176,5 @@ Third-party components and assets remain subject to their respective licences.
 ---
 
 **Built on science. Designed for musical chaos.**
-
 ### HELLRAISER — Musical chaos reimagined.
-
 **Potato Studios — simplicity reimagined.**
