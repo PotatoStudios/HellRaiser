@@ -178,3 +178,6 @@ Third-party components and assets remain subject to their respective licences.
 **Built on science. Designed for musical chaos.**
 ### HELLRAISER — Musical chaos reimagined.
 **Potato Studios — simplicity reimagined.**
+
+Patreon — Project information, updates & support
+https://www.patreon.com/PotatoTheory⁠
