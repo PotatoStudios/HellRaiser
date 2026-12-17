@@ -11,7 +11,7 @@
   <img src="HL_poster_mini_H.jpeg" width="100%" alt="PEELER HELLRAISER">
 </p>
 
-`B00010` · `v1.0.4` · `BETA`
+`B00010` · `v1.0.5` · `BETA`
 
 ---
 
